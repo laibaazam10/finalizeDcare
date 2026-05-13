@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Home</title>
+
+  <link rel="icon" type="image/png" href="image/dcaree-removebg-preview.png">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+<body>
+
+  <!-- Navbar -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-light bg-light fixed-top py-3">
+    <div class="container">
+
+      <!-- LOGO -->
+      <a class="navbar-brand fw-bold" href="index.html">
+        <img src="image/D_care_Logo.jpg-removebg-preview.png" alt="Dcare Logo" class="logo">
+      </a>
+
+      <!-- MOBILE TOGGLER -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- MENU -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+
+        <ul class="navbar-nav align-items-lg-center">
+
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+
+          <!-- PRODUCTS DROPDOWN -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+              Our Products
+            </a>
+
+            <ul class="dropdown-menu">
+
+              <!-- Modular OR -->
+              <li class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Modular OR</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="icu.html">Intsy Modular Room System</a></li>
+                  <li><a class="dropdown-item" href="otlight.html">OT Lights</a></li>
+                  <li><a class="dropdown-item" href="oxygenlining.html">Oxygene System</a></li>
+                </ul>
+              </li>
+
+              <!-- Critical Care -->
+              <li class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Critical Care</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="biyovent.html">Biyovent</a></li>
+                  <li><a class="dropdown-item" href="bioscope.html">Bioscope</a></li>
+                  <li><a class="dropdown-item" href="bioaqua.html">Bioaqua</a></li>
+                  <li><a class="dropdown-item" href="bioflow.html">Bioflow</a></li>
+                </ul>
+              </li>
+
+              <!-- CSSD -->
+              <li class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">CSSD</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="OR.html">Operating Room Furniture</a></li>
+                  <li><a class="dropdown-item" href="MR.html">Morgue Room & Anatomy Lab</a></li>
+                  <li><a class="dropdown-item" href="EP.html">Endoscopy Products</a></li>
+                  <li><a class="dropdown-item" href="HR.html">Hospital Room Furniture</a></li>
+                  <li><a class="dropdown-item" href="SH.html">Stainless-steel Hospital Furniture</a></li>
+                </ul>
+              </li>
+
+              <!-- Oncology -->
+              <li class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Intervention Oncology</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="TB.html">Tumor Ablation</a></li>
+                  <li><a class="dropdown-item" href="ES.html">Energy Surgery</a></li>
+                  <li><a class="dropdown-item" href="endoscopyy.html">Endoscopy</a></li>
+                  <li><a class="dropdown-item" href="SS.html">Surgical Stapling </a></li>
+                  <li><a class="dropdown-item" href="CT.html">CT/MRI</a></li>
+                  <li><a class="dropdown-item" href="NS.html">Navigation System</a></li>
+                </ul>
+              </li>
+
+              <!-- Burns -->
+              <li class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Burns Treatment Center</a>
+
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="dvt.html">DVT Pump</a></li>
+                  <li><a class="dropdown-item" href="BL.html">Bath Lifters</a></li>
+                  <li><a class="dropdown-item" href="BS.html">Bath Systems</a></li>
+                  <li><a class="dropdown-item" href="BT.html">Burns Treatment</a></li>
+                  <li><a class="dropdown-item" href="HC.html">Hygiene Comfort</a></li>
+                  <li><a class="dropdown-item" href="liquid.html">Liquids</a></li>
+                  <li><a class="dropdown-item" href="shower.html">Shower System</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Our Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="clients.html">Our Clients</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="carousel-section">
+    <div id="customCarousel" class="carousel slide" data-bs-ride="carousel">
+
+      <!-- Indicators -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="3"></button>
+        <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="4"></button>
+        <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="5"></button>
+      </div>
+
+      <!-- Slides -->
+      <div class="carousel-inner">
+
+        <!-- SLIDE 1 -->
+        <div class="carousel-item active position-relative">
+
+          <img src="image/bioflow.png" class="d-block w-100 carousel-img" alt="">
+
+          <img src="image/biosis.jpg" class="carousel-logo" alt="logo">
+
+
+          <div class="carousel-text">
+            Bio Flow Machine
+          </div>
+        </div>
+
+        <div class="carousel-item position-relative">
+
+          <img src="image/or patient strecher.png" class="d-block w-100 carousel-img" alt="">
+
+          <img src="image/arjo.webp" class="carousel-logo" alt="logo">
+
+
+          <div class="carousel-text">
+            OR Patient Strecher
+          </div>
+
+        </div>
+
+        <div class="carousel-item  position-relative">
+          <img src="image/biosaqua.png" class="d-block w-100 carousel-img" alt="">
+          <img src="image/biosis.jpg" class="carousel-logo" alt="logo">
+          <div class="carousel-text">
+            Bio Aqua Ventilator
+          </div>
+        </div>
+
+        <div class="carousel-item position-relative">
+
+          <img src="image/panel type morgue unit.png" class="d-block w-100 carousel-img" alt="">
+
+          <img src="image/arjo.webp" class="carousel-logo" alt="logo">
+
+
+          <div class="carousel-text">
+            Panel Type Morgue Unit
+          </div>
+        </div>
+
+        <div class="carousel-item  position-relative">
+
+          <img src="image/abilation.jpg" class="d-block w-100 carousel-img" alt="">
+
+          <img src="image/surgonnova.jpg" class="carousel-logo" alt="logo">
+
+
+          <div class="carousel-text">
+            Tumor Abilation
+          </div>
+        </div>
+
+        <div class="carousel-item position-relative">
+
+          <img src="image/stepler.jpg" class="d-block w-100 carousel-img" alt="">
+          <img src="image/surgonnova.jpg" class="carousel-logo" alt="logo">
+          <div class="carousel-text">
+            Surgical Stapling
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-container">
+      <!-- LEFT -->
+      <div class="hero-left">
+        <p class="tagline">The D Care - It's all about total care!</p>
+        <h1>
+          Advanced Medical <br>
+          Equipment & Solutions <br>
+          For Your Facility.
+        </h1>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="hero-right">
+        <p class="description">
+          The D Care provides top-quality medical machines and equipment to hospitals, clinics, and laboratories.
+          Our solutions empower healthcare providers with reliable, innovative devices for diagnostics, treatment,
+          and patient care. Experience precision, safety, and efficiency with The D Care’s range of medical equipment.
+        </p>
+
+        <div class="actions">
+          <a href="contact.html" class="btn">Contact Us →</a>
+          <div class="contact">
+            <div class="icon">📞</div>
+            <div>
+              <p class="small">Call Us When You Need Help!</p>
+              <h3>24/7 Support: +92 333 3304 957</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature-section py-5"data-aos="fade-right">
+    <div class="container">
+
+      <div class="row align-items-center">
+
+        <!-- 🔹 LEFT SIDE (TEXT) -->
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <h2 class="section-title">About Our Company</h2>
+
+          <p class="section-subtitle mx-auto">
+            Established in 2012, The D Care has grown into a trusted and dynamic name in the healthcare
+            and medical supply industry. What started as a focused business has evolved into a comprehensive
+            solutions provider, supporting both government and private healthcare institutions with reliability
+            and scale. The company has built a strong reputation  through its active role in government tenders,
+            consistently delivering  with compliance,efficiency, and professionalism.
+
+            At the same time, The D Care serves as a key distributor and importer, connecting international
+            manufacturers
+            with local healthcare providers—ensuring access to high-quality, globally sourced medical products within
+            Pakistan.
+
+            Over the years, The D Care has developed lasting partnerships with hospitals and institutions,driven by
+            trust,
+            performance, and a shared goal of improving healthcare standards.
+          </p>
+        </div>
+
+        <!-- 🔹 RIGHT SIDE (IMAGE + CARD) -->
+        <div class="col-lg-6">
+          <div class="feature-card position-relative">
+
+            <img src="image/icu room.jpg" class="img-fluid main-img" alt="feature">
+
+            <div class="overlay-box">
+              <h4 class="title">Company History</h4>
+
+              <div class="point">
+                <span>✔</span>
+                <div>
+                  <strong>Vision:</strong>
+                  <p>Our goal is to elevate standards of care and become a symbol of trust and excellence worldwide.</p>
+                </div>
+              </div>
+
+              <div class="point">
+                <span>✔</span>
+                <div>
+                  <strong>Mission:</strong>
+                  <p>Our mission is to empower healthcare providers, strengthen systems, and contribute to saving lives
+                    at scale.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="products-section py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 section-title" data-aos="fade-up">
+      Our Products
+    </h2>
+
+    <div class="row g-4">
+
+      <!-- Product Card -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+        <div class="product-card">
+          <img src="image/bioscope.png" alt="MRI Machine">
+          <div class="overlay">
+            <h4>Bioscope</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="product-card">
+          <img src="image/endocsopy pre washing sink.png" alt="CT Scan">
+          <div class="overlay">
+            <h4>Endoscopy Pre Washing Sink</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="product-card">
+          <img src="image/endoscopy.png" alt="X-Ray">
+          <div class="overlay">
+            <h4>Endoscopy</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="product-card">
+          <img src="image/five motor icu bed .png" alt="Ultrasound">
+          <div class="overlay">
+            <h4>Five Motor ICU Bed</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+        <div class="product-card">
+          <img src="image/stainless.png" alt="ICU Ventilator">
+          <div class="overlay">
+            <h4>Plaster Preparation Table</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+        <div class="product-card">
+          <img src="image/panel type morgue unit.png" alt="Patient Monitor">
+          <div class="overlay">
+            <h4>Panel Type Morgue</h4>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+ <section class="py-5">
+  <div class="container">
+
+    <h2 class="heading" data-aos="fade-up">
+      “Our Impact in Healthcare”
+    </h2>
+
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="stat-card">
+          <div class="stat-number counter" data-target="30">0</div>
+          <div class="stat-title">Our Projects</div>
+          <div class="stat-text">
+            The D care has completed 300+ global healthcare projects, offering reliable and high-quality medical solutions
+            across multiple regions.
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+        <div class="stat-card">
+          <div class="stat-number counter" data-target="30">0</div>
+          <div class="stat-title">Our Clients</div>
+          <div class="stat-text">
+            We proudly serve a diverse range of healthcare clients, including hospitals, clinics, and medical
+            institutions worldwide, delivering trusted and high-quality solutions.
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="stat-card">
+          <div class="stat-number counter" data-target="100">0</div>
+          <div class="stat-title">Our Products</div>
+          <div class="stat-text">
+            The D care offers a wide range of advanced medical equipment, delivering reliable, high-quality solutions to
+            meet modern healthcare needs.
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="blog-section py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 section-title" data-aos="fade-up">
+      Latest Articles
+    </h2>
+
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+        <div class="blog-card">
+
+          <div class="blog-img">
+            <img src="image/dvt pump.webp" alt="">
+            <span class="blog-tag">BLOG POST</span>
+          </div>
+
+          <div class="blog-content">
+            <h4>
+              DVT pumps use intermittent pneumatic compression (IPC) technology. 
+            </h4>
+            <p>
+              Deep Vein Thrombosis (DVT) is a serious medical condition where blood clots form in deep veins, most
+              commonly in the legs. If not treated or prevented, these clots can travel to the lungs and cause a
+              life-threatening pulmonary embolism. One of the most effective preventive tools used in hospitals is the
+              DVT pump, also known as a sequential compression device (SCD). 
+            </p>
+            <div class="blog-date"></div><br>
+            <a href="news.html" class="btn btn-info text-white">
+              Read More
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+        <div class="blog-card">
+
+          <div class="blog-img red">
+            <img src="image/hygineeee.jpg" alt="">
+            <span class="blog-tag">BLOG POST</span>
+          </div>
+
+          <div class="blog-content">
+            <h4>
+              Hygiene or Healthcare Hygiene 
+            </h4>
+            <p>
+              Bath medical machines are specialized healthcare devices designed to maintain proper hygiene for
+              patients who are unable to bathe independently. These patients may be bedridden, elderly, post-surgery,
+              or critically ill, and require assisted bathing to ensure cleanliness, comfort, and infection
+              prevention.
+
+              These machines allow safe and controlled full or partial body washing, often directly in hospital beds
+              or dedicated bathing units, without moving the patient unnecessarily. 
+            </p>
+            <div class="blog-date"></div><br>
+            <a href="news.html" class="btn btn-info text-white">
+              Read More
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="blog-card">
+
+          <div class="blog-img blue">
+            <img src="image/navigartion system.png" alt="">
+            <span class="blog-tag">BLOG POST</span>
+          </div>
+
+          <div class="blog-content">
+            <h4>
+              The system shows real-time movement on a digital screen
+            </h4>
+            <p>
+              A medical navigation system is an advanced computer-assisted technology that provides real-time visual
+              guidance to surgeons during medical procedures. It works like a “GPS system for the human body,” helping
+              doctors accurately locate organs, tissues, and surgical instruments inside the body.
+
+              By combining imaging data such as CT scans, MRI, and X-rays with tracking sensors, it allows surgeons to
+              perform highly precise and safer procedures. 
+            </p>
+            <div class="blog-date"></div><br>
+            <a href="news.html" class="btn btn-info text-white">
+              Read More
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+  
+  <section class="video-section py-5"data-aos="fade-left">
+  <div class="container">
+
+    <!-- Heading -->
+    <h2 class="section-title mb-4">HEALTH IN MOTION — JUST PUSH PLAY</h2>
+    <hr>
+
+    <div class="row mt-4">
+
+      <!-- LEFT MAIN VIDEO -->
+      <div class="col-lg-8 mb-4">
+
+        <div class="main-video position-relative">
+
+          <!-- YouTube -->
+          <iframe id="mainVideoFrame" width="100%" height="400"
+            src="https://www.youtube.com/embed/_ELhpTs3Uj0"
+            frameborder="0" allow="autoplay; encrypted-media" allowfullscreen>
+          </iframe>
+
+          <!-- MP4 -->
+          <video id="mainVideo" width="100%" height="400" controls
+            style="display:none; border-radius:10px;">
+          </video>
+
+        </div>
+
+        <!-- TEXT (FIXED POSITION) -->
+        <div class="mt-3">
+          <h4>Navigation System for Ablation</h4>
+        </div>
+
+      </div>
+
+      <!-- RIGHT SIDE VIDEOS -->
+      <div class="col-lg-4">
+
+        <!-- Video 1 (YouTube) -->
+        <div class="video-card d-flex align-items-center mb-4"
+          onclick="changeMainVideo('Y_W9Gn1sTqM')">
+
+          <div class="video-thumb position-relative">
+            <img src="https://img.youtube.com/vi/Y_W9Gn1sTqM/hqdefault.jpg">
+            <div class="play-btn">▶</div>
+          </div>
+
+          <h6 class="ms-3">Bio2Flow High Flow Oxygene Therapy Device</h6>
+        </div>
+
+        <!-- Video 2 (MP4) -->
+        <div class="video-card d-flex align-items-center mb-4"
+          onclick="playMP4('image/video final.mp4')">
+
+          <div class="video-thumb position-relative">
+            <video width="120" height="70"
+              style="object-fit:cover; border-radius:8px;"
+              poster="image/icu waDD FINAL.jpg">
+            </video>
+
+            <div class="play-btn">▶</div>
+          </div>
+
+          <h6 class="ms-3">CSSD Department</h6>
+        </div>
+
+        <!-- Video 3 (MP4) -->
+        <div class="video-card d-flex align-items-center mb-4"
+          onclick="playMP4('image/final video.mp4')">
+
+          <div class="video-thumb position-relative">
+            <video width="120" height="70"
+              style="object-fit:cover; border-radius:8px;"
+              poster="image/final.jpg">
+            </video>
+
+            <div class="play-btn">▶</div>
+          </div>
+
+          <h6 class="ms-3">Isolation Rooms</h6>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+  
+  <footer class="footer-section pt-5">
+    <div class="container">
+      <div class="row">
+
+        <!-- ABOUT -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <h5 class="footer-title">The D care</h5>
+          <p class="footer-text">
+            We provide high-quality medical equipment and healthcare solutions
+            to hospitals, clinics, and laboratories with reliability and care.
+          </p>
+
+          <!-- SOCIAL LINKS -->
+          <div class="social-icons">
+            <a href="https://www.linkedin.com/company/the-d-care/about/?viewAsMember=true"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="col-lg-2 col-md-6 mb-4">
+          <h6 class="footer-title">Quick Links</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="contact.html">Contact</a></li>
+
+          </ul>
+        </div>
+
+        <!-- PRODUCTS -->
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h6 class="footer-title">Our Products</h6>
+          <ul class="footer-links">
+            <li><a href="biyovent.html">Bioyvent</a></li>
+            <li><a href="otlight.html">OT Lights</a></li>
+            <li><a href="EP.html">Endoscopy Products</a></li>
+            <li><a href="dvt.html">DVT Pumps</a></li>
+            <li><a href="SS.html">Surgical Stapling</a></li>
+          </ul>
+        </div>
+
+        <!-- CITIES -->
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h6 class="footer-title">We Serve</h6>
+         <p>All over Pakistan</p>
+        </div>
+      </div>
+
+      <!-- BOTTOM -->
+      <div class="footer-bottom text-center mt-4 pt-3">
+        <p>© 2026 The D care. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="./script.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+
+</body>
+
+</html>
